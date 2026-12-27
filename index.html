@@ -149,6 +149,823 @@ footer.ft{text-align:center;font-size:12.5px;color:#8a99b5;padding:18px 14px 8px
     <div class="logo">🔬</div>
     <div>
       <h1>مراجعة الاختبار العملي · علوم</h1>
+      <p class="sub">الصف الأول الإعدادي · من صفحات المراجعة (١٠٣ إلى ١١١)</p>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+<!-- ================= HOME ================= -->
+<section class="tab active" id="home">
+  <div class="hero">
+    <span class="pill g">جاهز للمذاكرة في ٢٠ دقيقة</span>
+    <h2>يلا نراجع العملي سوا 👋</h2>
+    <p class="lead">الموقع ده مبني على صفحات المراجعة اللي بعتها د. محمد بس. كل حاجة هنا موجودة في الصفحات · واللي مش واضح في الصورة قلت عليه بصراحة في «ملاحظات».</p>
+    <div class="stats">
+      <div class="stat"><b>٧</b><span>نماذج</span></div>
+      <div class="stat"><b>٨</b><span>أجهزة</span></div>
+      <div class="stat"><b>٦</b><span>محاكاة</span></div>
+      <div class="stat"><b>٢٥</b><span>سؤال</span></div>
+    </div>
+    <div class="mt14 center"><button class="btn" onclick="go('models')">ابدأ من النماذج ←</button></div>
+  </div>
+
+  <div class="card">
+    <h2>خطة المذاكرة (٢٠ دقيقة)</h2>
+    <ol class="plan">
+      <li><b>٥ دقايق:</b> افتح «النماذج والأجهزة» واضغط على كل كارت · اقرأ الاسم والاستخدام.</li>
+      <li><b>٧ دقايق:</b> العب في «المحاكاة» · جرّب بنفسك واقرأ الخلاصة تحت كل تجربة.</li>
+      <li><b>٣ دقايق:</b> راجع «بطاقات الحفظ» بسرعة قبل النوم.</li>
+      <li><b>٥ دقايق:</b> حل «اختبر نفسك» · لو غلطت في سؤال، اقرأ السبب وارجع له.</li>
+    </ol>
+  </div>
+
+  <div class="card">
+    <h2>أهم حاجة في الامتحان العملي</h2>
+    <p class="lead">الامتحان بيشوف الصورة ويسألك: <b>«اذكر اسم النموذج اللي أمامك، وفيما يستخدم؟»</b>. يعني المطلوب منك: <b>الاسم + الاستخدام</b>. ركّز على الاتنين دول.</p>
+    <p class="ref">من صفحة ١٠٤</p>
+  </div>
+</section>
+
+<!-- ================= MODELS ================= -->
+<section class="tab" id="models">
+  <div class="card">
+    <span class="pill">صفحة ١٠٤</span>
+    <h2>الأجهزة: الاستخدام ← الاسم</h2>
+    <p class="lead">اقرأ الاستخدام الأول، قول الاسم في سرك، وبعدين اضغط للتأكد.</p>
+  </div>
+  <div id="devices"></div>
+
+  <div class="card mt14">
+    <span class="pill p">صفحة ١٠٣</span>
+    <h2>النماذج السبعة (تتسأل بالصورة)</h2>
+    <p class="lead">دي النماذج اللي جاية صورها في المراجعة · احفظ أسماءها، وشوفها في الكتاب صـ١٠٣.</p>
+  </div>
+  <div id="models-list"></div>
+</section>
+
+<!-- ================= SIMULATIONS ================= -->
+<section class="tab" id="sims">
+  <div class="card">
+    <span class="pill g">٦ محاكاة</span>
+    <h2>جرّب بنفسك</h2>
+    <p class="lead">كل تجربة فيها زرار وحركة · العب فيها، وبعدها اقرأ «الخلاصة» عشان تثبت في دماغك.</p>
+  </div>
+
+  <!-- 1 electroscope -->
+  <div class="sim">
+    <h3>١) الإلكترونوسكوب <span class="tag">صفحة ١٠٤</span></h3>
+    <p class="lead">الجهاز ده بيوريك هل الجسم مشحون، ونوع شحنته، وقد إيه الشحنة.</p>
+    <div class="stage">
+      <svg viewBox="0 0 320 240" id="svg-esc">
+        <circle cx="160" cy="40" r="11" fill="#8d9bb5"/>
+        <rect x="147" y="48" width="26" height="14" rx="4" fill="#b9c4d6"/>
+        <rect x="104" y="62" width="112" height="150" rx="16" fill="#e7f1ff" stroke="#b9cfe8" stroke-width="2"/>
+        <rect x="160" y="56" width="5" height="92" rx="2" fill="#7b8798"/>
+        <g id="leafL"><rect x="158.5" y="146" width="4" height="46" rx="2" fill="#c9a227" transform="rotate(0 160 148)"/></g>
+        <g id="leafR"><rect x="158.5" y="146" width="4" height="46" rx="2" fill="#c9a227" transform="rotate(0 160 148)"/></g>
+        <text id="escSignL" x="138" y="200" font-size="15" fill="#c62828" text-anchor="middle"></text>
+        <text id="escSignR" x="182" y="200" font-size="15" fill="#c62828" text-anchor="middle"></text>
+        <text x="160" y="228" font-size="11" fill="#6b7a94" text-anchor="middle">ورقتان من المعدن</text>
+      </svg>
+    </div>
+    <div class="ctrl">
+      <button class="g" data-esc-sign="1">قضيب موجب +</button>
+      <button class="g" data-esc-sign="-1">قضيب سالب −</button>
+      <label>مقدار الشحنة</label>
+      <input type="range" id="escRange" min="0" max="5" value="0" step="1">
+    </div>
+    <div class="readout" id="escOut">حرّك الشريط أو اضغط «قضيب موجب» عشان تشحن الجهاز.</div>
+    <div class="simq" data-q="esc">
+      <b>سؤال سريع:</b> لو قوّينا الشحنة، الورقتان بتعمل إيه؟
+      <div class="opts">
+        <button data-ok="1">تتفرقان أكتر</button>
+        <button data-ok="0">ترجعان مع بعض</button>
+        <button data-ok="0">مفيش تغيير</button>
+      </div>
+      <div class="fb"></div>
+    </div>
+  </div>
+
+  <!-- 2 hofmann -->
+  <div class="sim">
+    <h3>٢) فولتامتر هوفمان <span class="tag">صفحة ١٠٤ · ١٠٦</span></h3>
+    <p class="lead">بيحلّل الماء كهربياً لعنصريه: الهيدروجين والأكسجين.</p>
+    <div class="stage">
+      <svg viewBox="0 0 320 240" id="svg-hof">
+        <rect x="86" y="34" width="40" height="150" rx="8" fill="#eaf3ff" stroke="#a9c4e4" stroke-width="2"/>
+        <rect x="194" y="34" width="40" height="150" rx="8" fill="#eaf3ff" stroke="#a9c4e4" stroke-width="2"/>
+        <rect x="86" y="184" width="148" height="22" rx="8" fill="#eaf3ff" stroke="#a9c4e4" stroke-width="2"/>
+        <rect id="hofGas1" x="89" y="37" width="34" height="0" fill="#ffffff" stroke="#dfe9f6"/>
+        <rect id="hofGas2" x="197" y="37" width="34" height="0" fill="#ffffff" stroke="#dfe9f6"/>
+        <rect id="hofWater1" x="89" y="37" width="34" height="144" fill="#cfe6ff"/>
+        <rect id="hofWater2" x="197" y="37" width="34" height="144" fill="#cfe6ff"/>
+        <rect x="98" y="168" width="16" height="10" rx="2" fill="#7b8798"/>
+        <rect x="206" y="168" width="16" height="10" rx="2" fill="#7b8798"/>
+        <text x="106" y="200" font-size="14" font-weight="bold" fill="#c62828" text-anchor="middle">−</text>
+        <text x="214" y="200" font-size="14" font-weight="bold" fill="#1d4fa0" text-anchor="middle">+</text>
+        <text x="106" y="26" font-size="13" font-weight="bold" fill="#12203a" text-anchor="middle">(١)</text>
+        <text x="214" y="26" font-size="13" font-weight="bold" fill="#12203a" text-anchor="middle">(٢)</text>
+        <g id="hofBubbles" opacity="0"></g>
+        <text x="160" y="228" font-size="11" fill="#6b7a94" text-anchor="middle">القطب السالب (−) والقطب الموجب (+)</text>
+      </svg>
+    </div>
+    <div class="ctrl">
+      <button class="g" id="hofRun">شغّل التيار ⚡</button>
+      <button id="hofReset">من الأول</button>
+    </div>
+    <div class="readout" id="hofOut">اضغط «شغّل التيار» وشوف الغاز بيتجمع في الأنبوبين.</div>
+    <div class="simq" data-q="hof">
+      <b>سؤال سريع:</b> الغاز اللي بيتجمع عند القطب السالب في الأنبوب (١) هو…
+      <div class="opts">
+        <button data-ok="1">الهيدروجين</button>
+        <button data-ok="0">الأكسجين</button>
+      </div>
+      <div class="fb"></div>
+    </div>
+  </div>
+
+  <!-- 3 density -->
+  <div class="sim">
+    <h3>٣) الطفو والغوص (الكثافة) <span class="tag">صفحة ١٠٧</span></h3>
+    <p class="lead">حطّ الجسم في الماء وشوف: يطفو ولا يغوص؟</p>
+    <div class="stage">
+      <svg viewBox="0 0 320 240" id="svg-den">
+        <rect x="58" y="52" width="204" height="164" rx="12" fill="#f2f8ff" stroke="#a9c4e4" stroke-width="2"/>
+        <rect x="60" y="92" width="200" height="122" fill="#cfe6ff"/>
+        <line x1="60" y1="92" x2="260" y2="92" stroke="#8fb8e0" stroke-width="2"/>
+        <g id="obj-nail" style="transition:transform .8s ease" transform="translate(0,0)">
+          <rect x="126" y="34" width="7" height="30" rx="2" fill="#6b7280"/>
+          <rect x="120" y="28" width="19" height="7" rx="3" fill="#4b5563"/>
+          <text x="134" y="24" font-size="9" fill="#4b5563" text-anchor="middle">مسمار</text>
+        </g>
+        <g id="obj-cork" style="transition:transform .8s ease" transform="translate(0,0)">
+          <circle cx="176" cy="45" r="13" fill="#d8b06a" stroke="#b8934f"/>
+          <text x="176" y="24" font-size="9" fill="#8a6a2f" text-anchor="middle">فلين</text>
+        </g>
+        <g id="obj-wood" style="transition:transform .8s ease" transform="translate(0,0)">
+          <rect x="196" y="38" width="34" height="14" rx="3" fill="#a9713f"/>
+          <text x="213" y="24" font-size="9" fill="#7a4d24" text-anchor="middle">خشب</text>
+        </g>
+        <g id="obj-ice" style="transition:transform .8s ease" transform="translate(0,0)">
+          <rect x="86" y="34" width="26" height="22" rx="5" fill="#d9f0ff" stroke="#9ecbe8"/>
+          <text x="99" y="24" font-size="9" fill="#5b7d94" text-anchor="middle">ثلج</text>
+        </g>
+      </svg>
+    </div>
+    <div class="ctrl">
+      <button class="g" data-drop="nail">حطّ المسمار</button>
+      <button class="g" data-drop="cork">حطّ الفلين</button>
+      <button class="g" data-drop="wood">حطّ الخشب</button>
+      <button class="g" data-drop="ice">حطّ الثلج</button>
+      <button id="denReset">رجّع كل حاجة</button>
+    </div>
+    <div class="readout" id="denOut">جرّب كل جسم لوحده وشوف مكانه في الماء.</div>
+    <div class="simq" data-q="den">
+      <b>سؤال سريع:</b> المسمار بيغوص في الماء لأن…
+      <div class="opts">
+        <button data-ok="1">كثافته أكبر من كثافة الماء</button>
+        <button data-ok="0">كثافته أقل من كثافة الماء</button>
+        <button data-ok="0">وزنه صغير</button>
+      </div>
+      <div class="fb"></div>
+    </div>
+  </div>
+
+  <!-- 4 viscosity -->
+  <div class="sim">
+    <h3>٤) اللزوجة: العسل والماء <span class="tag">صفحة ١٠٧</span></h3>
+    <p class="lead">اللزوجة = مقاومة السائل للانسياب. اسكب الاتنين وشوف مين الأسرع.</p>
+    <div class="stage">
+      <svg viewBox="0 0 320 240" id="svg-vis">
+        <rect x="66" y="30" width="56" height="170" rx="10" fill="#fff8e8" stroke="#e0cfa4" stroke-width="2"/>
+        <rect x="198" y="30" width="56" height="170" rx="10" fill="#f2f8ff" stroke="#a9c4e4" stroke-width="2"/>
+        <circle id="dropHoney" cx="94" cy="60" r="11" fill="#d99b1c" style="transition:transform 3s linear" transform="translate(0,0)"/>
+        <circle id="dropWater" cx="226" cy="60" r="11" fill="#3aa0e0" style="transition:transform 1.1s linear" transform="translate(0,0)"/>
+        <text x="94" y="22" font-size="12" font-weight="bold" fill="#8a6a2f" text-anchor="middle">عسل</text>
+        <text x="226" y="22" font-size="12" font-weight="bold" fill="#1d4fa0" text-anchor="middle">ماء</text>
+        <line x1="40" y1="200" x2="280" y2="200" stroke="#c9d4e6" stroke-width="3"/>
+      </svg>
+    </div>
+    <div class="ctrl">
+      <button class="g" id="visRun">اسكب الاتنين 🍯💧</button>
+      <button id="visReset">من الأول</button>
+    </div>
+    <div class="readout" id="visOut">اضغط «اسكب» وقارن سرعة نزول العسل والماء.</div>
+    <div class="simq" data-q="vis">
+      <b>سؤال سريع:</b> اللزوجة خاصية…
+      <div class="opts">
+        <button data-ok="1">فيزيائية</button>
+        <button data-ok="0">كيميائية</button>
+      </div>
+      <div class="fb"></div>
+    </div>
+  </div>
+
+  <!-- 5 mixture separation -->
+  <div class="sim">
+    <h3>٥) فصل مخلوط الماء والملح <span class="tag">صفحة ١٠٦</span></h3>
+    <p class="lead">مخلوط متجانس · بنفصله بالتبخير والتكثيف.</p>
+    <div class="stage">
+      <svg viewBox="0 0 320 240" id="svg-mix">
+        <rect x="34" y="80" width="92" height="110" rx="10" fill="#f2f8ff" stroke="#a9c4e4" stroke-width="2"/>
+        <rect id="mixWater" x="36" y="112" width="88" height="76" fill="#cfe6ff"/>
+        <rect id="mixSalt" x="40" y="176" width="80" height="10" rx="4" fill="#e6e0c8" opacity="0"/>
+        <path id="mixFlame" d="M80 214 q10 -14 0 -24 q-10 10 0 24" fill="#ff9d2e" opacity="0"/>
+        <path d="M126 96 q34 -22 62 0" stroke="#b9cfe8" stroke-width="7" fill="none" stroke-linecap="round"/>
+        <rect x="196" y="104" width="80" height="86" rx="10" fill="#f2f8ff" stroke="#a9c4e4" stroke-width="2"/>
+        <rect id="mixPure" x="198" y="150" width="76" height="38" fill="#dff0ff" opacity="0"/>
+        <text x="80" y="70" font-size="10" fill="#6b7a94" text-anchor="middle">ماء + ملح</text>
+        <text x="236" y="70" font-size="10" fill="#6b7a94" text-anchor="middle">ماء مقطّر</text>
+        <text id="mixVapor" x="160" y="86" font-size="14" fill="#8fb8e0" text-anchor="middle" opacity="0">بخار ↑</text>
+      </svg>
+    </div>
+    <div class="ctrl">
+      <button class="g" id="mixRun">سخّن المخلوط 🔥</button>
+      <button id="mixReset">من الأول</button>
+    </div>
+    <div class="readout" id="mixOut">اضغط «سخّن» وشوف إيه اللي بيحصل للماء والملح.</div>
+    <div class="simq" data-q="mix">
+      <b>سؤال سريع:</b> مخلوط الماء والملح نوعه…
+      <div class="opts">
+        <button data-ok="1">متجانس</button>
+        <button data-ok="0">غير متجانس</button>
+      </div>
+      <div class="fb"></div>
+    </div>
+  </div>
+
+  <!-- 6 photosynthesis -->
+  <div class="sim">
+    <h3>٦) البناء الضوئي <span class="tag">صفحة ١٠٨</span></h3>
+    <p class="lead">شغّل الضوء والماء والهواء، وشوف النبات بيعمل إيه.</p>
+    <div class="stage">
+      <svg viewBox="0 0 320 240" id="svg-pho">
+        <circle id="phoSun" cx="48" cy="42" r="18" fill="#ffd34d" stroke="#f0b400" stroke-width="2"/>
+        <g id="phoRays" opacity=".9" stroke="#ffd34d" stroke-width="3">
+          <line x1="48" y1="14" x2="48" y2="6"/><line x1="48" y1="70" x2="48" y2="78"/>
+          <line x1="20" y1="42" x2="12" y2="42"/><line x1="76" y1="42" x2="84" y2="42"/>
+        </g>
+        <rect x="0" y="196" width="320" height="44" fill="#8d6242"/>
+        <rect x="0" y="190" width="320" height="10" fill="#6f4a30"/>
+        <g id="phoPlant">
+          <rect x="156" y="120" width="8" height="76" fill="#3f8f4a"/>
+          <ellipse cx="140" cy="130" rx="20" ry="11" fill="#4caf50" transform="rotate(-20 140 130)"/>
+          <ellipse cx="180" cy="130" rx="20" ry="11" fill="#4caf50" transform="rotate(20 180 130)"/>
+          <ellipse cx="142" cy="160" rx="18" ry="10" fill="#43a047" transform="rotate(-15 142 160)"/>
+          <ellipse cx="178" cy="160" rx="18" ry="10" fill="#43a047" transform="rotate(15 178 160)"/>
+          <path d="M160 196 q-14 18 -26 22 M160 196 q14 18 26 22" stroke="#8a6a3f" stroke-width="3" fill="none"/>
+        </g>
+        <g id="phoIn" opacity="0">
+          <text x="234" y="86" font-size="11" fill="#1d4fa0" text-anchor="middle">ثاني أكسيد الكربون</text>
+          <path d="M234 92 l-14 12" stroke="#1d4fa0" stroke-width="2" marker-end="url(#ar)"/>
+          <text x="60" y="176" font-size="11" fill="#0f6f5c" text-anchor="middle">ماء وأملاح</text>
+          <path d="M60 182 l16 -14" stroke="#0f6f5c" stroke-width="2"/>
+        </g>
+        <g id="phoOut" opacity="0">
+          <text x="262" y="150" font-size="11" fill="#b8327f" text-anchor="middle">سكر جلوكوز</text>
+          <text x="262" y="168" font-size="11" fill="#0f8f4d" text-anchor="middle">أكسجين</text>
+        </g>
+        <defs><marker id="ar" markerWidth="6" markerHeight="6" refX="3" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#1d4fa0"/></marker></defs>
+      </svg>
+    </div>
+    <div class="ctrl">
+      <button class="g on" data-pho="light">الضوء ☀️</button>
+      <button class="g on" data-pho="water">ماء وأملاح 💧</button>
+      <button class="g on" data-pho="air">هواء (CO₂) 🌬️</button>
+    </div>
+    <div class="readout" id="phoOutBox">كل حاجة موجودة · النبات بيعمل بناء ضوئي.</div>
+    <div class="card" style="box-shadow:none;border:1px dashed #cfe0d8;background:#f4fbf7;margin-top:8px">
+      <div class="center" style="font-weight:800;font-size:14.5px">ماء + ثاني أكسيد الكربون + ضوء ⟶ سكر جلوكوز + أكسجين</div>
+    </div>
+    <div class="simq" data-q="pho">
+      <b>سؤال سريع:</b> الغاز اللي النبات بيطلعه من الثغور في العملية دي هو…
+      <div class="opts">
+        <button data-ok="1">الأكسجين</button>
+        <button data-ok="0">ثاني أكسيد الكربون</button>
+      </div>
+      <div class="fb"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CARDS ================= -->
+<section class="tab" id="cards">
+  <div class="card">
+    <span class="pill p">بطاقات سريعة</span>
+    <h2>اقلب البطاقة</h2>
+    <p class="lead">اقرأ السؤال، جاوب في سرك، وبعدين اضغط على البطاقة عشان تشوف الإجابة.</p>
+  </div>
+  <div id="cards-list"></div>
+</section>
+
+<!-- ================= QUIZ ================= -->
+<section class="tab" id="quiz">
+  <div class="card">
+    <span class="pill">اختبر نفسك</span>
+    <h2>٢٥ سؤال</h2>
+    <p class="lead">اختار الإجابة الصح وهتعرف على طول ليه هي صح · وكل سؤال مكتوب جنبه صفحته في المراجعة.</p>
+  </div>
+  <div class="card" id="quiz-box">
+    <div class="qbar"><i id="qbar"></i></div>
+    <div id="quiz-inner"></div>
+  </div>
+</section>
+
+<!-- ================= NOTES ================= -->
+<section class="tab" id="notes">
+  <div class="card">
+    <span class="pill">بصراحة</span>
+    <h2>ملاحظات مهمة</h2>
+    <p class="lead">الموقع ده مبني على صفحات المراجعة (من ١٠٣ إلى ١١١) بس. فيه حاجات في الصور طلعت مش واضحة · مسجلها لك تحت عشان تراجعها من الكتاب قبل الامتحان.</p>
+  </div>
+
+  <div class="note"><b>١) صفحة ١٠٤ · رقم ٨:</b> الجهاز اللي «يستخدم في تحديد الوقت من خلال طول الظل واتجاهه» · اسمه المطبوع مش واضح في الصورة، لكن استخدامه واضح.</div>
+  <div class="note"><b>٢) صفحة ١٠٥ · فوق:</b> العنوان اللي فوق صور الحيوانات (البقرة/السمكة/الضفدع/الذبابة) مش واضح، فمش كتبته.</div>
+  <div class="note"><b>٣) صفحة ١٠٥ · تحت:</b> سؤال رسمة النبات (أ / ب / الساق) والكلام المكتوب باليد جنبه مش واضحين.</div>
+  <div class="note"><b>٤) صفحة ١٠٨ · فوق:</b> رسمة الجهاز بالأرقام (١) و(٢) و(٣) و(٤) مش واضحة، فمش دخلتها في الموقع.</div>
+  <div class="note"><b>٥) صفحات ١٠٩ و١١٠ و١١١:</b> فيها أسئلة (المغناطيس، المنطاد، المرايا، أطوار القمر، الخلايا) لكن الكتابة صغيرة جداً في الصورة · راجعها من الكتاب مباشرة.</div>
+
+  <div class="card">
+    <h2>راجع من الكتاب قبل ما تنام</h2>
+    <ul class="clean">
+      <li><b>ص١٠٣:</b> النماذج السبعة (مغناطيس حدوة الحصان، الخلايا، عفن الخبز، المجموعة الشمسية).</li>
+      <li><b>ص١٠٤:</b> الأجهزة الثمانية واستخداماتها · ده أهم سؤال في العملي.</li>
+      <li><b>ص١٠٥:</b> حركة الأميبا واليوجلينا والبراميسيوم.</li>
+      <li><b>ص١٠٦:</b> الجدول الدوري + فصل المخلوط + فولتامتر هوفمان.</li>
+      <li><b>ص١٠٧:</b> الميثان + اللزوجة + الكثافة + الطفو والغوص.</li>
+      <li><b>ص١٠٨:</b> البناء الضوئي ومعادلته.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>نصيحة أخيرة 🌙</h2>
+    <p class="lead">نام بدري. الصبح راجع الأجهزة الثمانية بس (٥ دقايق) · دي اللي بتاخد أكتر درجات في الاختبار العملي. بالتوفيق يا مؤمن 💪</p>
+  </div>
+</section>
+
+<footer class="ft">إعداد د. محمد حمدي</footer>
+</main>
+
+<nav class="bn">
+  <button data-tab="home" class="on"><span class="ic">🏠</span>الرئيسية</button>
+  <button data-tab="models"><span class="ic">🔎</span>النماذج</button>
+  <button data-tab="sims"><span class="ic">🧪</span>المحاكاة</button>
+  <button data-tab="cards"><span class="ic">🃏</span>بطاقات</button>
+  <button data-tab="quiz"><span class="ic">✅</span>اختبر نفسك</button>
+  <button data-tab="notes"><span class="ic">📝</span>ملاحظات</button>
+</nav>
+
+<script>
+function ar(n){return String(n).replace(/[0-9]/g,function(d){return '٠١٢٣٤٥٦٧٨٩'[+d];});}
+
+/* ---------- navigation ---------- */
+function go(id){
+  document.querySelectorAll('.tab').forEach(function(t){t.classList.toggle('active',t.id===id);});
+  document.querySelectorAll('nav.bn button').forEach(function(b){b.classList.toggle('on',b.dataset.tab===id);});
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+document.querySelectorAll('nav.bn button').forEach(function(b){
+  b.addEventListener('click',function(){go(b.dataset.tab);});
+});
+
+/* ---------- data ---------- */
+var DEVICES=[
+ {u:'قياس الشحنة الكهربية الضعيفة',n:'جهاز الكولوم ميتر',r:'ص١٠٤'},
+ {u:'الكشف عن البصمات غير الواضحة · بيستخدمها خبراء الأدلة الجنائية',n:'الفرشاة المغناطيسية',r:'ص١٠٤'},
+ {u:'تحديد الاتجاهات الجغرافية الأساسية الأربعة للأرض',n:'البوصلة',r:'ص١٠٤'},
+ {u:'قياس وزن الجسم',n:'جهاز النيوتن ميتر «الميزان الزنبركي»',r:'ص١٠٤'},
+ {u:'يقوم بدور الكُلى في تنقية الدم من السموم',n:'جهاز الغسيل الكلوي',r:'ص١٠٤'},
+ {u:'تحليل الماء كهربياً إلى عنصريه: الأكسجين والهيدروجين',n:'جهاز فولتامتر هوفمان',r:'ص١٠٤'},
+ {u:'الاستدلال على الحالة الكهربية للأجسام · تحديد نوع شحنة الأجسام المشحونة · مقارنة مقدار الشحنة على الأجسام المختلفة',n:'جهاز الإلكترونوسكوب',r:'ص١٠٤'},
+ {u:'تحديد الوقت من خلال طول الظل واتجاهه',n:'الاسم مش واضح في الصورة · راجعه من الكتاب',r:'ص١٠٤'}
+];
+var MODELS=[
+ {n:'مغناطيس على هيئة حدوة حصان',r:'ص١٠٣ · ١م/١'},
+ {n:'الخلية البكتيرية',r:'ص١٠٣ · ٢م/١'},
+ {n:'فطر عفن الخبز',r:'ص١٠٤ · ٢م/١'},
+ {n:'الخلية النباتية',r:'ص١٠٥ · ٢م/١'},
+ {n:'بكتيريا العقد الجذرية',r:'ص١٠٥ · ٣م/١'},
+ {n:'الخلية الحيوانية',r:'ص١٠٦ · ٣م/١'},
+ {n:'المجموعة الشمسية',r:'ص١٠٣ · ١م/٢'}
+];
+var CARDS=[
+ ['الجهاز اللي بيقيس الشحنة الكهربية الضعيفة','جهاز الكولوم ميتر'],
+ ['البوصلة بتحدد إيه؟','الاتجاهات الجغرافية الأساسية الأربعة للأرض'],
+ ['النيوتن ميتر (الميزان الزنبركي) بيقيس إيه؟','وزن الجسم'],
+ ['فولتامتر هوفمان بيعمل إيه؟','يحلل الماء كهربياً إلى أكسجين وهيدروجين'],
+ ['جهاز الغسيل الكلوي بيعمل دور إيه؟','دور الكُلى: تنقية الدم من السموم'],
+ ['الأميبا بتتحرك بإيه؟','الأقدام الكاذبة'],
+ ['اليوجلينا والبراميسيوم بيتحركوا بإيه؟','اليوجلينا بالسوط · والبراميسيوم بالأهداب'],
+ ['عناصر الفئة (أ) اسمها إيه وعدد مجموعاتها؟','العناصر الانتقالية · ١٠ مجموعات'],
+ ['سلاسل الفئة (f) هي…','اللانثانيدات والأكتينيدات'],
+ ['مخلوط الماء والملح: نوعه وطريقة فصله؟','متجانس · ينفصل بالتبخر والتكثيف'],
+ ['الميثان CH4','مركب عضوي · ذرة كربون + ٤ ذرات هيدروجين · روابط تساهمية أحادية · مجموعة 4A'],
+ ['العسل والماء يختلفان في…','اللزوجة · خاصية فيزيائية'],
+ ['الفلين والحديد يمكن التمييز بينهما بـ…','الكثافة · خاصية فيزيائية'],
+ ['إيه اللي يطفو وإيه اللي يغوص في الماء؟','يطفو: الخشب والفلين والثلج وبقعة الزيت (كثافتها أقل) · يغوص: المسمار والشمعة (كثافتهما أكبر)'],
+ ['معادلة البناء الضوئي','ماء + ثاني أكسيد الكربون + ضوء ⟶ سكر جلوكوز + أكسجين']
+];
+
+/* ---------- render devices & models ---------- */
+(function(){
+  var d=document.getElementById('devices'),h='';
+  DEVICES.forEach(function(it,i){
+    h+='<details class="rev"><summary><span class="n">'+(i+1)+'</span><span>'+it.u+'<br><span class="qmark">اسم الجهاز إيه؟</span></span></summary>'+
+       '<div class="body"><div class="big">'+it.n+'</div><p class="ref">'+it.r+'</p></div></details>';
+  });
+  d.innerHTML=h;
+  var m=document.getElementById('models-list'),g='';
+  MODELS.forEach(function(it,i){
+    g+='<details class="rev"><summary><span class="n">'+(i+1)+'</span><span>'+it.n+'<br><span class="qmark">ده اسم النموذج زي ما هو في المراجعة</span></span></summary>'+
+       '<div class="body"><div class="big">'+it.n+'</div><p>المطلوب في الامتحان: اذكر اسم النموذج. شوف صورته في الكتاب '+it.r+'</p></div></details>';
+  });
+  m.innerHTML=g;
+})();
+
+/* ---------- flashcards ---------- */
+(function(){
+  var box=document.getElementById('cards-list'),h='';
+  CARDS.forEach(function(c){
+    h+='<div class="fc"><div class="in"><div class="face front">'+c[0]+'</div><div class="face back">'+c[1]+'</div></div></div>';
+  });
+  box.innerHTML=h;
+  box.querySelectorAll('.fc').forEach(function(el){
+    el.addEventListener('click',function(){el.classList.toggle('flip');});
+  });
+})();
+
+/* ---------- quick questions in sims ---------- */
+document.querySelectorAll('.simq').forEach(function(q){
+  var fb=q.querySelector('.fb');
+  q.querySelectorAll('.opts button').forEach(function(b){
+    b.addEventListener('click',function(){
+      var ok=b.dataset.ok==='1';
+      var right=q.querySelector('.opts button[data-ok="1"]').textContent;
+      q.querySelectorAll('.opts button').forEach(function(x){x.classList.add('dim');});
+      b.classList.remove('dim');b.classList.add(ok?'ok':'no');
+      fb.textContent = ok ? 'صح ✅ أحسنت.' : 'غلط ❌ · الإجابة الصح: '+right;
+      fb.className='fb show '+(ok?'ok':'no');
+    });
+  });
+});
+
+/* ---------- 1 electroscope ---------- */
+(function(){
+  var charge=0,sign=1;
+  var leafL=document.getElementById('leafL'),leafR=document.getElementById('leafR');
+  var out=document.getElementById('escOut'),range=document.getElementById('escRange');
+  var sL=document.getElementById('escSignL'),sR=document.getElementById('escSignR');
+  function draw(){
+    var a=charge*9;
+    leafL.querySelector('rect').setAttribute('transform','rotate('+(-a)+' 160 148)');
+    leafR.querySelector('rect').setAttribute('transform','rotate('+a+' 160 148)');
+    var ch = charge===0 ? '' : (sign>0?'+':'−');
+    sL.textContent=ch;sR.textContent=ch;
+    sL.setAttribute('fill', sign>0?'#c62828':'#1d4fa0');
+    sR.setAttribute('fill', sign>0?'#c62828':'#1d4fa0');
+    if(charge===0){out.textContent='الشحنة صفر · الورقتان في وضعها الطبيعي، يعني الجسم مش مشحون.';}
+    else{
+      out.innerHTML='الشحنة: <b>'+ar(charge)+'</b> · '+(sign>0?'موجبة (+)':'سالبة (−)')+'<br>الورقتان اتفرقتا: كل ما الشحنة تزيد، التفرق يزيد.';
+    }
+  }
+  document.querySelectorAll('[data-esc-sign]').forEach(function(b){
+    b.addEventListener('click',function(){
+      sign=parseInt(b.dataset.escSign,10);
+      if(charge===0){charge=3;range.value=3;}
+      document.querySelectorAll('[data-esc-sign]').forEach(function(x){x.classList.remove('on');});
+      b.classList.add('on');draw();
+    });
+  });
+  range.addEventListener('input',function(){charge=parseInt(range.value,10);draw();});
+  draw();
+})();
+
+/* ---------- 2 hofmann ---------- */
+(function(){
+  var g1=document.getElementById('hofGas1'),g2=document.getElementById('hofGas2');
+  var w1=document.getElementById('hofWater1'),w2=document.getElementById('hofWater2');
+  var out=document.getElementById('hofOut'),run=document.getElementById('hofRun');
+  var bubbles=document.getElementById('hofBubbles');
+  var t=null,h=0,MAX1=96,MAX2=48;
+  function paint(){
+    g1.setAttribute('height',h); w1.setAttribute('y',37+h); w1.setAttribute('height',144-h);
+    var h2=h/2;
+    g2.setAttribute('height',h2); w2.setAttribute('y',37+h2); w2.setAttribute('height',144-h2);
+  }
+  function stop(){if(t){clearInterval(t);t=null;}run.textContent='شغّل التيار ⚡';bubbles.setAttribute('opacity','0');}
+  run.addEventListener('click',function(){
+    if(t){stop();return;}
+    bubbles.setAttribute('opacity','1');
+    run.textContent='وقّف التيار ⏸';
+    t=setInterval(function(){
+      h+=2; if(h>=MAX1){h=MAX1;paint();stop();
+        out.innerHTML='خلصنا!<br>الأنبوب (١) عند القطب السالب: <b>هيدروجين</b> (حجمه ضعف التاني)<br>الأنبوب (٢) عند القطب الموجب: <b>أكسجين</b>';
+        return;}
+      paint();
+      out.innerHTML='بيتجمع غاز… الأنبوب (١) = <b>'+(h/MAX1*100).toFixed(0)+'%</b> · الأنبوب (٢) = <b>'+(h/MAX1*50).toFixed(0)+'%</b>';
+    },90);
+  });
+  document.getElementById('hofReset').addEventListener('click',function(){stop();h=0;paint();out.textContent='اضغط «شغّل التيار» وشوف الغاز بيتجمع في الأنبوبين.';});
+  paint();
+})();
+
+/* ---------- 3 density ---------- */
+(function(){
+  var out=document.getElementById('denOut');
+  var pos={nail:{float:false,dy:141},cork:{float:true,dy:38},wood:{float:true,dy:44},ice:{float:true,dy:40}};
+  var names={nail:'المسمار',cork:'الفلين',wood:'الخشب',ice:'الثلج'};
+  document.querySelectorAll('[data-drop]').forEach(function(b){
+    b.addEventListener('click',function(){
+      var k=b.dataset.drop,el=document.getElementById('obj-'+k),p=pos[k];
+      el.setAttribute('transform','translate(0,'+p.dy+')');
+      out.innerHTML = p.float
+        ? '<b>'+names[k]+'</b> طفا على سطح الماء · لأن كثافته <b>أقل</b> من كثافة الماء.'
+        : '<b>'+names[k]+'</b> غاص في القاع · لأن كثافته <b>أكبر</b> من كثافة الماء.';
+    });
+  });
+  document.getElementById('denReset').addEventListener('click',function(){
+    ['nail','cork','wood','ice'].forEach(function(k){document.getElementById('obj-'+k).setAttribute('transform','translate(0,0)');});
+    out.textContent='جرّب كل جسم لوحده وشوف مكانه في الماء.';
+  });
+})();
+
+/* ---------- 4 viscosity ---------- */
+(function(){
+  var out=document.getElementById('visOut');
+  var h=document.getElementById('dropHoney'),w=document.getElementById('dropWater');
+  document.getElementById('visRun').addEventListener('click',function(){
+    h.style.transform='translate(0,130px)';w.style.transform='translate(0,130px)';
+    out.textContent='العسل بينزل ببطء… والماء سبقه.';
+    setTimeout(function(){out.innerHTML='<b>الماء</b> نزل أسرع · لأن لزوجته <b>أقل</b> من لزوجة العسل. اللزوجة خاصية <b>فيزيائية</b>.';},1150);
+  });
+  document.getElementById('visReset').addEventListener('click',function(){
+    h.style.transition='none';w.style.transition='none';
+    h.style.transform='translate(0,0)';w.style.transform='translate(0,0)';
+    setTimeout(function(){h.style.transition='transform 3s linear';w.style.transition='transform 1.1s linear';},40);
+    out.textContent='اضغط «اسكب» وقارن سرعة نزول العسل والماء.';
+  });
+})();
+
+/* ---------- 5 mixture ---------- */
+(function(){
+  var water=document.getElementById('mixWater'),salt=document.getElementById('mixSalt');
+  var pure=document.getElementById('mixPure'),vapor=document.getElementById('mixVapor'),flame=document.getElementById('mixFlame');
+  var out=document.getElementById('mixOut'),t=null;
+  function reset(){
+    if(t){clearInterval(t);t=null;}
+    water.setAttribute('y',112);water.setAttribute('height',76);
+    salt.setAttribute('opacity','0');pure.setAttribute('opacity','0');vapor.setAttribute('opacity','0');flame.setAttribute('opacity','0');
+    out.textContent='اضغط «سخّن» وشوف إيه اللي بيحصل للماء والملح.';
+  }
+  document.getElementById('mixRun').addEventListener('click',function(){
+    reset();flame.setAttribute('opacity','1');vapor.setAttribute('opacity','1');
+    var step=0;
+    out.textContent='بننسخّن… الماء بيتبخر والملح بيفضل.';
+    t=setInterval(function(){
+      step++;
+      var hgt=Math.max(4,76-step*2.2);
+      water.setAttribute('y',112+(76-hgt));water.setAttribute('height',hgt);
+      salt.setAttribute('opacity',Math.min(1,step/12));
+      if(step>12){pure.setAttribute('opacity',Math.min(1,(step-12)/12));}
+      if(step>=26){
+        clearInterval(t);t=null;
+        vapor.setAttribute('opacity','0');flame.setAttribute('opacity','0');
+        out.innerHTML='البخار تكثّف تاني في الوعاء التاني = <b>ماء مقطّر</b>، والملح فضل في القاع. يعني فصلنا المخلوط بـ<b>التبخر والتكثيف</b>.';
+      }
+    },120);
+  });
+  document.getElementById('mixReset').addEventListener('click',reset);
+})();
+
+/* ---------- 6 photosynthesis ---------- */
+(function(){
+  var st={light:true,water:true,air:true};
+  var inn=document.getElementById('phoIn'),ou=document.getElementById('phoOut'),out=document.getElementById('phoOutBox');
+  var sun=document.getElementById('phoSun'),rays=document.getElementById('phoRays'),plant=document.getElementById('phoPlant');
+  function draw(){
+    var all=st.light&&st.water&&st.air;
+    inn.setAttribute('opacity',all?'1':'0');
+    ou.setAttribute('opacity',all?'1':'0');
+    sun.setAttribute('fill',st.light?'#ffd34d':'#cfd6e0');
+    rays.setAttribute('opacity',st.light?'0.9':'0');
+    plant.setAttribute('opacity',all?'1':'0.45');
+    if(all){out.innerHTML='كل حاجة موجودة: النبات بيمتص <b>الماء والأملاح</b> من الجذر، و<b>ثاني أكسيد الكربون</b> من الهواء، ويستخدم <b>الضوء</b> ← ينتج <b>سكر جلوكوز</b> و<b>أكسجين</b>.';}
+    else if(!st.light){out.innerHTML='من غير <b>ضوء</b> مفيش بناء ضوئي · العملية محتاجة الضوء.';}
+    else if(!st.water){out.innerHTML='من غير <b>ماء وأملاح</b> النبات مش هيقدر يعمل الغذاء.';}
+    else{out.innerHTML='من غير <b>ثاني أكسيد الكربون</b> (الهواء) العملية مش هتكتمل.';}
+  }
+  document.querySelectorAll('[data-pho]').forEach(function(b){
+    b.addEventListener('click',function(){
+      var k=b.dataset.pho;st[k]=!st[k];b.classList.toggle('on',st[k]);draw();
+    });
+  });
+  draw();
+})();
+
+/* ---------- quiz ---------- */
+(function(){
+  var QS=[
+   ['جهاز يستخدم في قياس الشحنة الكهربية الضعيفة',['جهاز الكولوم ميتر','جهاز الإلكترونوسكوب','البوصلة'],'ص١٠٤'],
+   ['الفرشاة المغناطيسية يستخدمها خبراء الأدلة الجنائية في…',['الكشف عن البصمات غير الواضحة','قياس وزن الأجسام','تحليل الماء'],'ص١٠٤'],
+   ['البوصلة تُستخدم في…',['تحديد الاتجاهات الجغرافية الأساسية الأربعة للأرض','قياس شدة التيار','تحديد الوقت'],'ص١٠٤'],
+   ['الجهاز الذي يقيس وزن الجسم هو…',['النيوتن ميتر «الميزان الزنبركي»','الكولوم ميتر','فولتامتر هوفمان'],'ص١٠٤'],
+   ['جهاز الغسيل الكلوي يقوم بدور…',['الكُلى في تنقية الدم من السموم','الرئة في التنفس','المعدة في الهضم'],'ص١٠٤'],
+   ['فولتامتر هوفمان يُستخدم في…',['تحليل الماء كهربياً إلى أكسجين وهيدروجين','قياس الضغط الجوي','قياس الشحنة الضعيفة'],'ص١٠٤'],
+   ['الإلكترونوسكوب يساعدنا على…',['تحديد نوع شحنة الأجسام المشحونة','قياس كتلة الجسم','قياس درجة الحرارة'],'ص١٠٤'],
+   ['في فولتامتر هوفمان، الغاز المتجمع عند القطب السالب (الأنبوب ١) هو…',['الهيدروجين','الأكسجين','النيتروجين'],'ص١٠٦'],
+   ['الكائن الذي يتحرك بالأقدام الكاذبة هو…',['الأميبا','اليوجلينا','البراميسيوم'],'ص١٠٥'],
+   ['اليوجلينا تتحرك بواسطة…',['السوط','الأهداب','الأقدام الكاذبة'],'ص١٠٥'],
+   ['البراميسيوم يتحرك بواسطة…',['الأهداب','السوط','الأقدام الكاذبة'],'ص١٠٥'],
+   ['الاسم الذي يطلق على عناصر الفئة (أ) وعدد مجموعاتها…',['العناصر الانتقالية · ١٠ مجموعات','العناصر الممثلة · ٨ مجموعات','الغازات النبيلة · ٦ مجموعات'],'ص١٠٦'],
+   ['سلاسل الفئة (f) هي…',['اللانثانيدات والأكتينيدات','العناصر الانتقالية','الهالوجينات'],'ص١٠٦'],
+   ['مخلوط الماء والملح…',['متجانس','غير متجانس','مركب'],'ص١٠٦'],
+   ['لفصل مخلوط الماء والملح نستخدم…',['التبخر والتكثيف','الترشيح','المغناطيس'],'ص١٠٦'],
+   ['الميثان CH4 هو…',['مركب عضوي','مركب غير عضوي','عنصر'],'ص١٠٧'],
+   ['عدد ذرات الهيدروجين في جزيء الميثان…',['٤ ذرات','ذرة واحدة','ذرتان'],'ص١٠٧'],
+   ['الروابط بين الكربون والهيدروجين في الميثان…',['تساهمية أحادية','أيونية','فلزية'],'ص١٠٧'],
+   ['رقم المجموعة التي ينتمي إليها الكربون في الجدول الدوري الحديث…',['4A','2A','7A'],'ص١٠٧'],
+   ['اختلاف سرعة انسياب العسل والماء يرجع إلى…',['اللزوجة','الكثافة','درجة الغليان'],'ص١٠٧'],
+   ['اللزوجة والكثافة تعتبران خصائص…',['فيزيائية','كيميائية','حيوية'],'ص١٠٧'],
+   ['أي المواد تطفو على سطح الماء؟',['الخشب والفلين والثلج','المسمار والشمعة','المسمار فقط'],'ص١٠٧'],
+   ['لماذا يغوص المسمار في الماء؟',['لأن كثافته أكبر من كثافة الماء','لأن وزنه صغير','لأنه مصنوع من معدن'],'ص١٠٧'],
+   ['العملية التي تقوم بها النباتات لصنع الغذاء…',['البناء الضوئي','التنفس','النتح'],'ص١٠٨'],
+   ['معادلة البناء الضوئي…',['ماء + ثاني أكسيد الكربون + ضوء ⟶ سكر جلوكوز + أكسجين','ماء + أكسجين ⟶ سكر + ضوء','ثاني أكسيد الكربون + أكسجين ⟶ ماء'],'ص١٠٨']
+  ];
+  var i=0,score=0,answered=false;
+  var inner=document.getElementById('quiz-inner'),bar=document.getElementById('qbar');
+
+  function shuffle(a){for(var k=a.length-1;k>0;k--){var j=Math.floor(Math.random()*(k+1));var tmp=a[k];a[k]=a[j];a[j]=tmp;}return a;}
+
+  function render(){
+    if(i>=QS.length){return finish();}
+    answered=false;
+    var q=QS[i],opts=shuffle(q[1].slice());
+    bar.style.width=(i/QS.length*100)+'%';
+    var h='<div class="ref">سؤال '+ar(i+1)+' من '+ar(QS.length)+' · '+q[2]+'</div>';
+    h+='<div class="qtext">'+q[0]+'</div>';
+    opts.forEach(function(o){
+      h+='<button class="opt" data-v="'+o+'">'+o+'</button>';
+    });
+    h+='<div class="fb" id="qfb"></div>';
+    inner.innerHTML=h;
+    inner.querySelectorAll('.opt').forEach(function(b){
+      b.addEventListener('click',function(){
+        if(answered)return;answered=true;
+        var ok=(b.dataset.v===q[1][0]);
+        var fb=document.getElementById('qfb');
+        if(ok){score++;b.classList.add('ok');fb.textContent='صح ✅ '+q[1][0];fb.className='fb show ok';}
+        else{
+          b.classList.add('no');
+          inner.querySelectorAll('.opt').forEach(function(x){if(x.dataset.v===q[1][0])x.classList.add('ok');});
+          fb.textContent='الإجابة الصح: '+q[1][0]+' · راجع '+q[2];
+          fb.className='fb show no';
+        }
+        var nxt=document.createElement('button');
+        nxt.className='btn mt8';
+        nxt.textContent=(i===QS.length-1)?'شوف النتيجة':'السؤال اللي بعده ←';
+        nxt.style.marginTop='12px';
+        nxt.addEventListener('click',function(){i++;render();});
+        inner.appendChild(nxt);
+      });
+    });
+    window.scrollTo({top:0,behavior:'smooth'});
+  }
+  function finish(){
+    bar.style.width='100%';
+    var pct=Math.round(score/QS.length*100),msg;
+    if(pct>=90)msg='ممتاز! انت جاهز للامتحان 💪';
+    else if(pct>=75)msg='كويس جداً · راجع اللي غلطت فيه وانت تمام.';
+    else if(pct>=50)msg='محتاج مراجعة سريعة: ارجع للنماذج والأجهزة تاني.';
+    else msg='متقلقش · خد ١٠ دقايق على قسم «النماذج» وبعدين عيد الاختبار.';
+    inner.innerHTML='<div class="score"><div class="big">'+ar(score)+' / '+ar(QS.length)+'</div><div class="msg">'+msg+'</div></div>';
+    var again=document.createElement('button');
+    again.className='btn';again.textContent='عيد الاختبار من الأول';
+    again.style.display='block';again.style.margin='14px auto 0';
+    again.addEventListener('click',function(){i=0;score=0;render();});
+    inner.appendChild(again);
+  }
+  render();
+})();
+</script>
+</body>
+</html>
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+
+.card{background:var(--card);border-radius:var(--r);padding:16px;box-shadow:var(--sh);margin-bottom:14px;border:1px solid var(--line)}
+.card h2{font-size:17px}
+.lead{color:var(--muted);font-size:14.5px}
+.pill{display:inline-block;background:#eef3ff;color:#1d4fa0;border-radius:999px;padding:3px 11px;font-size:12.5px;font-weight:700;margin:0 0 8px}
+.pill.g{background:#e8f6ef;color:#0f6f5c}
+.pill.p{background:#fdeef6;color:#a02a6b}
+.ref{font-size:12px;color:var(--muted);font-weight:700}
+
+/* ===== hero ===== */
+.hero{background:linear-gradient(135deg,#ffffff,#eef6f3);border:1px solid var(--line);border-radius:22px;padding:18px;box-shadow:var(--sh);margin-bottom:14px}
+.hero h2{font-size:22px;margin-bottom:4px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:14px}
+.stat{background:#fff;border:1px solid var(--line);border-radius:14px;padding:8px 4px;text-align:center}
+.stat b{display:block;font-size:18px;color:var(--acc)}
+.stat span{font-size:11px;color:var(--muted)}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--acc);color:#fff;border-radius:14px;padding:12px 18px;font-weight:800;box-shadow:0 4px 12px rgba(15,111,92,.25)}
+.btn.b{background:var(--acc2);box-shadow:0 4px 12px rgba(29,111,224,.25)}
+.btn.ghost{background:#fff;color:var(--acc);border:1.5px solid var(--acc);box-shadow:none}
+.btn:active{transform:translateY(1px)}
+
+.plan{list-style:none;padding:0;margin:6px 0 0;counter-reset:p}
+.plan li{counter-increment:p;position:relative;padding:9px 42px 9px 0;border-bottom:1px dashed var(--line);font-size:15px}
+.plan li:last-child{border:0}
+.plan li::before{content:counter(p);position:absolute;right:0;top:9px;width:28px;height:28px;border-radius:50%;background:#e8f6ef;color:var(--acc);font-weight:800;display:grid;place-items:center;font-size:14px}
+
+/* ===== reveal list ===== */
+details.rev{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:10px;overflow:hidden}
+details.rev>summary{list-style:none;cursor:pointer;padding:14px 14px;display:flex;gap:10px;align-items:flex-start;font-weight:700;font-size:15.5px}
+details.rev>summary::-webkit-details-marker{display:none}
+details.rev>summary .n{flex:0 0 auto;width:26px;height:26px;border-radius:8px;background:#eef3ff;color:#1d4fa0;display:grid;place-items:center;font-size:13px;font-weight:800}
+details.rev[open]>summary{background:#f2f8f6;border-bottom:1px solid var(--line)}
+details.rev .body{padding:12px 14px 14px}
+details.rev .body .big{font-size:17px;font-weight:800;color:var(--acc);margin-bottom:6px}
+details.rev .body p{font-size:14.5px;color:#33415c;margin:0}
+.qmark{color:var(--muted);font-weight:600;font-size:14px}
+
+/* ===== simulation shell ===== */
+.sim{background:#fff;border:1px solid var(--line);border-radius:20px;padding:14px;margin-bottom:16px;box-shadow:var(--sh)}
+.sim h3{font-size:16.5px;display:flex;align-items:center;gap:8px;margin-bottom:2px}
+.sim .tag{font-size:11.5px;background:#eef3ff;color:#1d4fa0;border-radius:999px;padding:2px 9px;font-weight:800}
+.stage{background:linear-gradient(180deg,#f7fafc,#eef3f8);border-radius:16px;margin:10px 0;overflow:hidden;border:1px solid #e6ecf4}
+.stage svg{display:block;width:100%;height:auto}
+.ctrl{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:8px 0}
+.ctrl button{background:#eef3ff;color:#1d4fa0;border-radius:12px;padding:9px 13px;font-weight:800;font-size:14px;border:1.5px solid transparent}
+.ctrl button.on{background:var(--acc2);color:#fff}
+.ctrl button.g{background:#e8f6ef;color:var(--acc)}
+.ctrl button.g.on{background:var(--acc);color:#fff}
+.ctrl label{font-size:13.5px;color:var(--muted);font-weight:700}
+input[type=range]{accent-color:var(--acc);width:130px}
+.readout{background:#0f1b2e;color:#d9e6ff;border-radius:12px;padding:10px 12px;font-size:14px;font-weight:700;min-height:44px;display:flex;align-items:center}
+.readout b{color:#7ee2c0}
+.simq{background:#fff8e6;border:1px solid #f3e2b0;border-radius:12px;padding:10px 12px;font-size:14px;margin-top:8px}
+.simq .opts{display:flex;gap:8px;flex-wrap:wrap;margin-top:6px}
+.simq .opts button{background:#fff;border:1.5px solid #e6d6a8;border-radius:10px;padding:7px 12px;font-weight:800;font-size:13.5px}
+.simq .opts button.ok{background:#e8f6ef;border-color:#0f8f4d;color:#0f8f4d}
+.simq .opts button.no{background:#fdeaea;border-color:#c62828;color:#c62828}
+.simq .fb{font-size:13.5px;margin-top:6px;font-weight:700;display:none}
+.simq .fb.show{display:block}
+
+/* ===== flashcards ===== */
+.fc{perspective:1000px;margin-bottom:10px}
+.fc .in{position:relative;transform-style:preserve-3d;transition:transform .5s;min-height:110px}
+.fc.flip .in{transform:rotateY(180deg)}
+.fc .face{position:absolute;inset:0;backface-visibility:hidden;border-radius:16px;padding:14px;display:flex;align-items:center;justify-content:center;text-align:center;font-weight:800;font-size:15px;box-shadow:var(--sh)}
+.fc .front{background:#fff;border:1px solid var(--line);color:var(--ink)}
+.fc .back{background:linear-gradient(135deg,#0f6f5c,#0b4f8a);color:#fff;transform:rotateY(180deg);font-size:14.5px;line-height:1.7}
+
+/* ===== quiz ===== */
+.qbar{height:8px;background:#e6ecf4;border-radius:99px;overflow:hidden;margin-bottom:12px}
+.qbar i{display:block;height:100%;background:linear-gradient(90deg,#0f6f5c,#1d6fe0);width:0;transition:width .3s}
+.qtext{font-size:17px;font-weight:800;margin-bottom:12px;line-height:1.7}
+.opt{display:block;width:100%;text-align:right;background:#fff;border:2px solid var(--line);border-radius:14px;padding:12px 14px;margin-bottom:9px;font-weight:700;font-size:15px;transition:.15s}
+.opt:active{transform:scale(.99)}
+.opt.ok{border-color:var(--ok);background:#eafaf0}
+.opt.no{border-color:var(--bad);background:#fdeaea}
+.opt.dim{opacity:.55}
+.fb{font-size:14px;font-weight:700;padding:10px 12px;border-radius:12px;margin:4px 0 10px;display:none}
+.fb.show{display:block}
+.fb.ok{background:#eafaf0;color:#0b6b3a;border:1px solid #bfe8cf}
+.fb.no{background:#fdeaea;color:#9c1c1c;border:1px solid #f3c4c4}
+.score{text-align:center;padding:14px}
+.score .big{font-size:44px;font-weight:900;color:var(--acc);line-height:1.1}
+.score .msg{font-size:15px;color:var(--muted);margin-top:6px}
+
+/* ===== notes ===== */
+.note{background:#fff;border-right:5px solid var(--gold);border-radius:12px;padding:12px 14px;margin-bottom:10px;font-size:14.5px;box-shadow:var(--sh)}
+.note b{color:var(--gold)}
+ul.clean{padding-right:18px;margin:6px 0;font-size:14.5px}
+ul.clean li{margin-bottom:6px}
+
+/* ===== bottom nav ===== */
+nav.bn{position:fixed;bottom:0;right:0;left:0;background:rgba(255,255,255,.97);backdrop-filter:blur(10px);border-top:1px solid var(--line);display:flex;justify-content:space-around;padding:7px 2px calc(7px + env(safe-area-inset-bottom));z-index:50}
+nav.bn button{display:flex;flex-direction:column;align-items:center;gap:2px;font-size:10.5px;font-weight:800;color:#8a99b5;padding:3px 2px;flex:1;border-radius:12px}
+nav.bn button .ic{font-size:19px;line-height:1}
+nav.bn button.on{color:var(--acc)}
+nav.bn button.on .ic{transform:translateY(-1px)}
+
+footer.ft{text-align:center;font-size:12.5px;color:#8a99b5;padding:18px 14px 8px;font-weight:700}
+.hint{font-size:12.5px;color:var(--muted);margin-top:6px}
+.center{text-align:center}
+.mt8{margin-top:8px}.mt14{margin-top:14px}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media(max-width:380px){.stats{grid-template-columns:repeat(2,1fr)}}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <div class="logo">🔬</div>
+    <div>
+      <h1>مراجعة الاختبار العملي · علوم</h1>
       <p class="sub">الصف الأول الإعدادي — من صفحات المراجعة (١٠٣ – ١١١)</p>
     </div>
   </div>
